@@ -1,0 +1,30 @@
+{
+  "name": "test_super_plugin",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "timeout": 10,
+  "capabilities": [
+    "idempotent"
+  ],
+  "input_schema": {
+    "type": "object",
+    "required": [
+      "msg",
+      "count"
+    ],
+    "properties": {
+      "msg": {
+        "type": "string",
+        "description": "msg field"
+      },
+      "count": {
+        "type": "number",
+        "description": "count field"
+      }
+    }
+  },
+  "example_payload": {
+    "msg": "example",
+    "count": 1
+  }
+}
